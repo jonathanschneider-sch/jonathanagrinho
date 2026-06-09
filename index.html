@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Pecuária Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Calculadora Pecuária Pro</h1>
+        <p>Gerencie a alimentação do seu rebanho com precisão e ética.</p>
+    </header>
+
+    <main>
+        <section class="calculator-box">
+            <h2>Cálculo de Consumo Diário</h2>
+            <form id="calcForm" novalidate>
+                <div class="input-group">
+                    <label for="animalCount">Número de Animais (Cabeças):</label>
+                    <input type="number" id="animalCount" min="1" required placeholder="Ex: 50">
+                </div>
+
+                <div class="input-group">
+                    <label for="avgWeight">Peso Médio por Animal (kg):</label>
+                    <input type="number" id="avgWeight" min="1" required placeholder="Ex: 450">
+                </div>
+
+                <div class="input-group">
+                    <label for="consumptionRate">Consumo Diário (% do peso vivo):</label>
+                    <input type="number" id="consumptionRate" step="0.1" min="0.1" required placeholder="Ex: 2.5">
+                </div>
+
+                <button type="submit">Calcular Total</button>
+            </form>
+
+            <div id="result" class="result-box hidden" aria-live="polite">
+                <h3>Resultado do Cálculo:</h3>
+                <p id="resultText"></p>
+            </div>
+            
+            <div id="errorMessage" class="error-box hidden" aria-live="assertive"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Calculadora Pecuária Pro. Desenvolvimento Sustentável e Tecnológico.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
